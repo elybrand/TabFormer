@@ -1,0 +1,6 @@
+torch>=2.0.0
+torchvision
+pandas
+scikit-learn
+transformers<5.0,>=4.0
+numpy
