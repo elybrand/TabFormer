@@ -1,6 +1,6 @@
 from torch.nn import CrossEntropyLoss
 
-from transformers.modeling_gpt2 import GPT2LMHeadModel
+from transformers import GPT2LMHeadModel
 
 
 class TabFormerGPT2LMHeadModel(GPT2LMHeadModel):
@@ -22,7 +22,7 @@ class TabFormerGPT2LMHeadModel(GPT2LMHeadModel):
     ):
         transformer_outputs = self.transformer(
             input_ids,
-            past=past,
+            past_key_values=past,
             attention_mask=attention_mask,
             token_type_ids=token_type_ids,
             position_ids=position_ids,
